@@ -5,7 +5,7 @@ const display = document.getElementById("booster-not");
 function updateDisplay() {
   if (display) {
     display.textContent = booster;
-    display.hidden = booster === 0;
+    // display.hidden = booster === 0;
   }
 }
 
