@@ -35,22 +35,13 @@ body {
   flex-direction: column;
   margin-right: 0.3em;
   margin-bottom: 0.3em;
-  width: 24%;
+  width: clamp(150px, 20vw, 245px);
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
   /**pixel ratio from API cards**/
   aspect-ratio: 245/337;
   border-radius: 10px;
 }
 
-/* On mouse-over, add a deeper shadow */
 .card:hover {
   box-shadow: 0 8px 16px 0 rgba(97, 67, 67, 0.3);
 }
-
-/* .image {
-  height: 6.3em;
-  width: 9em;
-  margin: 0.2em;
-  align-self: center;
-  background-color: lightgrey;
-} */
