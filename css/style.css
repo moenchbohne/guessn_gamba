@@ -11,6 +11,22 @@ html {
 h1 {
   color: var(--color-main);
 }
+#booster-link > a {
+  display: flex;
+  align-items: center;
+}
+#booster-link > a > span:first-child {
+  flex: 1;
+}
+
+#booster-not {
+  width: 1.2em;
+  height: 1.2em;
+  margin-left: 1em;
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  border-radius: 2px;
+}
 .page-links {
   a {
     border-radius: 5px;
