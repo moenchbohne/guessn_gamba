@@ -1,22 +1,7 @@
 body {
   margin-right: 0.1em;
 }
-.header {
-  display: flex;
-  align-items: center;
-  h1 {
-    margin: 0;
-  }
-}
 
-.button-icon {
-  margin-right: 1em;
-}
-
-.icon-box {
-  display: grid;
-  place-items: center;
-}
 .tabs {
   display: flex;
   button {
