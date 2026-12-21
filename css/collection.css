@@ -1,0 +1,39 @@
+.header {
+  display: flex;
+  align-items: center;
+  h1 {
+    margin: 0;
+  }
+}
+
+.button-icon {
+  margin-right: 1em;
+}
+
+.icon-box {
+  display: grid;
+  place-items: center;
+}
+.tabs {
+  display: flex;
+  button {
+    border-color: var(--button-color);
+    background-color: var(--button-color);
+    border-radius: 5px 5px 0 0;
+  }
+
+  button.selected {
+    background-color: var(--background);
+    border-width: 2px 1px 0 1px;
+  }
+}
+
+.container {
+  border-left: 1px solid var(--button-color);
+  height: 85vh;
+}
+
+.placeholder {
+  border-bottom: 1px solid var(--button-color);
+  flex: 1;
+}
