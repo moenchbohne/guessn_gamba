@@ -28,4 +28,7 @@ function removeBooster() {
   }
 }
 
-updateDisplay();
+window.addEventListener("pageshow", () => {
+  booster = Number(localStorage.getItem("booster") ?? 0);
+  updateDisplay();
+});

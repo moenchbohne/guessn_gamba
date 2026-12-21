@@ -1,0 +1,9 @@
+#no-booster {
+  max-width: 22em;
+  margin: 20vh auto;
+  padding: 2em;
+  text-align: center;
+  color: var(--color-main);
+  border: 1px solid var(--button-color);
+  border-radius: 10px;
+}
