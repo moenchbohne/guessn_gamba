@@ -9,9 +9,11 @@
 html {
   background-color: var(--background);
 }
+
 body {
   height: 95vh;
 }
+
 a {
   border-radius: 5px;
   margin: 5px 0;
@@ -30,9 +32,11 @@ a:hover,
 a:active {
   background-color: var(--button-color-hover);
 }
+
 .button-link {
   padding: 14px 25px;
 }
+
 .button-icon {
   padding: 0.5em;
 }
@@ -44,4 +48,22 @@ h1 {
 .icon-box svg {
   width: 1.2em;
   height: 1.2em;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+
+  h1 {
+    margin: 0;
+  }
+}
+
+.button-icon {
+  margin-right: 1em;
+}
+
+.icon-box {
+  display: grid;
+  place-items: center;
 }

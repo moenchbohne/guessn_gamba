@@ -1,8 +1,9 @@
-#booster-link > a {
+#booster-link>a {
   display: flex;
   align-items: center;
 }
-#booster-link > a > span:first-child {
+
+#booster-link>a>span:first-child {
   flex: 1;
 }
 
