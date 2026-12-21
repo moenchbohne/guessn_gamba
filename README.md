@@ -1,2 +1,5 @@
-# guessn_gamba
-Guess'n Gamba
+# Guess'n Gamba
+## Die Vision
+Guess'n Gamba ist ein Minispiel in dem, durch das Errateten von Pokemon-Sammelkarten anhand von einer beschränkten Auswahl an gegebenen Eigenschaften, Booster-Packs verdient werden können. So kann man sich auf eine _gamified_ Art mit seinen Lieblingskarten auseinandersetzen und sein Wissen erweitern, diese aber zugleich auch erspielen und sammeln.
+
+## 
