@@ -2,7 +2,7 @@
   <head>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/collection.css" />
-    <script src="../js/main.js" defer></script>
+    <script src="../js/collection.js" defer></script>
   </head>
   <body>
     <div class="header">
@@ -27,12 +27,12 @@
     </div>
     <div class="content">
       <div class="tabs">
-        <button onclick="setActive(this)">Neue Karten</button>
-        <button onclick="setActive(this)">Alle Karten</button>
-        <button onclick="setActive(this)">Doppelte Karten</button>
+        <button id="new" onclick="setActive(this)">Neue Karten</button>
+        <button id="all" onclick="setActive(this)">Alle Karten</button>
+        <button id="double" onclick="setActive(this)">Doppelte Karten</button>
         <div class="placeholder"></div>
       </div>
-      <div class="container"></div>
+      <div class="container card-area"></div>
     </div>
   </body>
 </html>
