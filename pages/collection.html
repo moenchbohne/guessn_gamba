@@ -1,38 +1,38 @@
-<html>
-  <head>
-    <link rel="stylesheet" href="../css/style.css" />
-    <link rel="stylesheet" href="../css/collection.css" />
-    <script src="../js/main.js" defer></script>
-  </head>
-  <body>
-    <div class="header">
-      <span class="icon-box">
-        <a class="button-icon" href="../index.html" aria-label="Startseite">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linejoin="round"
-            stroke-linecap="round"
-            aria-hidden="true"
-          >
-            <path d="M3 11l9-8 9 8" />
-            <path d="M5 9.5V21h14V9.5" />
-            <path d="M10 21v-6h4v6" />
-          </svg>
-        </a>
-      </span>
-      <h1 class="head-title">Meine Sammlung</h1>
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meine Sammlung · Guess’n Gamba</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/collection.css">
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/cards.js"></script>
+  <script defer src="../js/catalog.js"></script>
+</head>
+<body data-page="collection">
+  <header></header>
+  <main>
+    <div class="heading">
+      <h1>Meine Sammlung</h1>
+      <a class="button yellow" href="opening.html"><i data-icon="pack"></i>Booster öffnen <b class="counter"></b></a>
     </div>
-    <div class="content">
-      <div class="tabs">
-        <button onclick="setActive(this)">Neue Karten</button>
-        <button onclick="setActive(this)">Alle Karten</button>
-        <button onclick="setActive(this)">Doppelte Karten</button>
-        <div class="placeholder"></div>
-      </div>
-      <div class="container"></div>
+    <p id="progress"></p>
+    <progress max="48" value="0" aria-label="Fortschritt im Spielset"></progress>
+    <div class="tabs" aria-label="Sammlung filtern">
+      <button value="owned" aria-pressed="true">Meine Karten</button>
+      <button value="new">Neue Karten</button>
+      <button value="all">Alle Karten</button>
+      <button value="missing">Fehlende Karten</button>
+      <button value="extra">Doppelte Karten</button>
+      <button value="saved"><i data-icon="heart"></i>Wunschliste</button>
     </div>
-  </body>
+    <div id="filters"></div>
+    <p id="message" role="status"></p>
+    <div class="grid" id="cards"></div>
+    <div id="empty" class="empty" hidden></div>
+    <p class="later">Deckbau und Tausch von Doppelten <small>TO BE IMPLEMENTED</small></p>
+  </main>
+  <footer></footer>
+</body>
 </html>

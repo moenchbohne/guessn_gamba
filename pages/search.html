@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kartensuche · Guess’n Gamba</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/collection.css">
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/cards.js"></script>
+  <script defer src="../js/catalog.js"></script>
+</head>
+<body data-page="search">
+  <header></header>
+  <main>
+    <h1>Kartensuche</h1>
+    <p>Durchsuche den deutschen TCGdex-Katalog und merke dir Karten mit dem Herz.</p>
+    <div id="filters"></div>
+    <p id="message" role="status"></p>
+    <div class="grid" id="cards"></div>
+    <div id="empty" class="empty" hidden></div>
+    <div class="actions pager">
+      <button class="button white" id="prev">Zurück</button>
+      <span id="page"></span>
+      <button class="button white" id="next">Weiter</button>
+    </div>
+  </main>
+  <footer></footer>
+</body>
+</html>

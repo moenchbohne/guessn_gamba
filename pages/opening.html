@@ -1,5 +1,41 @@
-<html>
-  <body>
-    <h1 class="head-title">Booster</h1>
-  </body>
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booster öffnen · Guess’n Gamba</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/play.css">
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/cards.js"></script>
+  <script defer src="../js/opening.js"></script>
+</head>
+<body data-page="opening">
+  <header></header>
+  <main>
+    <h1>Booster öffnen</h1>
+    <p>Jeden Tag gibt’s einen Gratis-Booster. Im Ratespiel kannst du weitere gewinnen.</p>
+    <section class="stage">
+      <div class="display">
+        <button class="wrapper" id="pack" aria-label="Booster öffnen">
+          <span>GUESS’N GAMBA</span><strong>151</strong><span>5 KARTEN</span>
+        </button>
+        <button id="reveal" class="mystery" hidden></button>
+      </div>
+      <div class="round">
+        <h2 id="title"></h2>
+        <p id="description" aria-live="polite"></p>
+        <div class="actions">
+          <button class="button yellow" id="open"></button>
+          <a class="button yellow" id="earn" href="guess.html" hidden>Zum Ratespiel</a>
+          <a class="link" href="collection.html">Meine Sammlung <i data-icon="arrow"></i></a>
+        </div>
+        <details><summary>Was steckt im Booster?</summary>
+          <p>Fünf zufällige Karten aus unserem Spielset mit 48 Karten. Pro Karte sind es 60 % häufige, 25 % ungewöhnliche, 10 % seltene und 5 % besondere Karten. Jede zehnte Karte glänzt im Schnitt als Holo-Variante. Doppelte sind möglich.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer></footer>
+</body>
 </html>

@@ -1,0 +1,70 @@
+// Kleine, feste Spielauswahl aus TCGdex (de, sv03.5).
+// Nummer, Name, Typ, KP, Seltenheit, Stufe, Illustration, erste Attacke.
+const rows = [
+  ["001", "Bisasam", "Pflanze",70,"Häufig", "Basis", "Yuu Nishida", "Egelsamen"],
+  ["004", "Glumanda", "Feuer",70,"Häufig", "Basis", "GIDORA", "Feurige Verwüstung"],
+  ["007", "Schiggy", "Wasser",60,"Häufig", "Basis", "kantaro", "Panzerschutz"],
+  ["010", "Raupy", "Pflanze",50,"Häufig", "Basis", "Tika Matsuno", "Laubmampfer"],
+  ["016", "Taubsi", "Farblos",50,"Häufig", "Basis", "Oswaldo KATO", "Familienruf"],
+  ["019", "Rattfratz", "Farblos",40,"Häufig", "Basis", "sowsow", "Wundnager"],
+  ["023", "Rettan", "Unlicht",70,"Häufig", "Basis", "Kedamahadaitai Yawarakai", "Säurespeier"],
+  ["025", "Pikachu", "Elektro",60,"Häufig", "Basis", "Naoyo Kimura", "Ladevorgang"],
+  ["027", "Sandan", "Kampf",60,"Häufig", "Basis", "kodama", "Kratzer"],
+  ["035", "Piepi", "Psycho",60,"Häufig", "Basis", "ryoma uratsuka", "Mondschaueinladung"],
+  ["037", "Vulpix", "Feuer",70,"Häufig", "Basis", "kawayoo", "Super-Versengung"],
+  ["039", "Pummeluff", "Farblos",70,"Häufig", "Basis", "saino misaki", "Führen"],
+  ["043", "Myrapla", "Pflanze",60,"Häufig", "Basis", "Sekio", "Rasierblatt"],
+  ["050", "Digda", "Kampf",50,"Häufig", "Basis", "Miki Tanaka", "Abrupter Kopfstoß"],
+  ["052", "Mauzi", "Farblos",70,"Häufig", "Basis", "Naoki Saito", "Miau, komm her"],
+  ["054", "Enton", "Wasser",70,"Häufig", "Basis", "Taira Akitsu", "Kopfzerbrechen"],
+  ["058", "Fukano", "Feuer",80,"Häufig", "Basis", "Atsushi Furusawa", "Vaporisieren"],
+  ["066", "Machollo", "Kampf",70,"Häufig", "Basis", "Ryuta Fuse", "Bergzermalmer"],
+  ["074", "Kleinstein", "Kampf",80,"Häufig", "Basis", "Uta", "Verhärten"],
+  ["079", "Flegmon", "Psycho",80,"Häufig", "Basis", "OKACHEKE", "Baden im Meer"],
+  ["081", "Magnetilo", "Elektro",60,"Häufig", "Basis", "Yuka Morii", "Mini-Stromstoß"],
+  ["092", "Nebulak", "Psycho",50,"Häufig", "Basis", "Tomokazu Komiya", "Würgegas"],
+  ["095", "Onix", "Kampf",120,"Ungewöhnlich", "Basis", "Shin Nagasawa", "Gerölllawine"],
+  ["104", "Tragosso", "Kampf",70,"Häufig", "Basis", "Shinya Komatsu", "Zweimal zuschlagen"],
+  ["116", "Seeper", "Wasser",60,"Häufig", "Basis", "aspara", "Regenplatscher"],
+  ["129", "Karpador", "Wasser",30,"Häufig", "Basis", "Kouki Saitou", "Platschiger Platscher"],
+  ["130", "Garados", "Wasser",190,"Selten", "Rang 1", "Kouki Saitou", "Hyperstrahl"],
+  ["131", "Lapras", "Wasser",110,"Ungewöhnlich", "Basis", "LINNE", "Spring auf meinen Rücken"],
+  ["132", "Ditto", "Farblos",60,"Selten", "Basis", "KIYOTAKA OSHIYAMA", "Plopp"],
+  ["133", "Evoli", "Farblos",70,"Häufig", "Basis", "Narumi Sato", "Bunte Freunde"],
+  ["143", "Relaxo", "Farblos",150,"Ungewöhnlich", "Basis", "HYOGONOSUKE", "Prallpresse"],
+  ["147", "Dratini", "Drache",60,"Häufig", "Basis", "Sanosuke Sakuma", "Verprügler"],
+  ["149", "Dragoran", "Drache",180,"Selten", "Rang 2", "Sanosuke Sakuma", "Drachenpuls"],
+  ["150", "Mewtu", "Psycho",130,"Selten", "Basis", "AKIRA EGAWA", "Reflektive Barriere"],
+  ["151", "Mew-ex", "Psycho",180,"Doppelselten", "Basis", "aky CG Works", "Genom-Hacking"],
+  ["166", "Bisasam", "Pflanze",70,"Selten, Illustration", "Basis", "Yoriyuki Ikegami", "Egelsamen"],
+  ["168", "Glumanda", "Feuer",70,"Selten, Illustration", "Basis", "miki kudo", "Feurige Verwüstung"],
+  ["170", "Schiggy", "Wasser",60,"Selten, Illustration", "Basis", "Mitsuhiro Arita", "Panzerschutz"],
+  ["172", "Raupy", "Pflanze",50,"Selten, Illustration", "Basis", "Teeziro", "Laubmampfer"],
+  ["173", "Pikachu", "Elektro",60,"Selten, Illustration", "Basis", "Hiroyuki Yamamoto", "Ladevorgang"],
+  ["175", "Enton", "Wasser",70,"Selten, Illustration", "Basis", "Whisker", "Kopfzerbrechen"],
+  ["178", "Tangela", "Pflanze",80,"Selten, Illustration", "Basis", "Oswaldo KATO", "Taktvolles Knäuel"],
+  ["180", "Amonitas", "Wasser",100,"Selten, Illustration", "Rang 1", "Yano Keiji", "Tentakelrückkehr"],
+  ["182", "Bisaflor-ex", "Pflanze",340,"Ultra Selten", "Rang 2", "PLANETA Yamashita", "Gefährliche Giftranke"],
+  ["183", "Glurak-ex", "Feuer",330,"Ultra Selten", "Rang 2", "PLANETA Mochizuki", "Tapfere Flügel"],
+  ["199", "Glurak-ex", "Feuer",330,"Selten, besondere Illustration", "Rang 2", "miki kudo", "Tapfere Flügel"],
+  ["200", "Turtok-ex", "Wasser",330,"Selten, besondere Illustration", "Rang 2", "Mitsuhiro Arita", "Zwillingsdüsen"],
+  ["201", "Simsala-ex", "Psycho",310,"Selten, besondere Illustration", "Rang 2", "Shinya Komatsu", "Gedankenstoß"]
+];
+
+const deck = rows.map(([number, name, type, hp, rarity, stage, artist, move]) => ({
+  id: 'sv03.5-' + number,
+  localId: number,
+  name,
+  types: [type],
+  hp,
+  rarity,
+  stage,
+  illustrator: artist,
+  attacks: [{ name: move }],
+  set: { name: '151' },
+  image: 'https://assets.tcgdex.net/de/sv/sv03.5/' + number
+}));
+
+function randomItem(list) {
+  return list[Math.floor(Math.random() * list.length)];
+}

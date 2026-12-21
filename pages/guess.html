@@ -1,5 +1,42 @@
-<html>
-  <body>
-    <h1 class="head-title">Ratespiel</h1>
-  </body>
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ratespiel · Guess’n Gamba</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/play.css">
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/cards.js"></script>
+  <script defer src="../js/guess.js"></script>
+</head>
+<body data-page="guess">
+  <header></header>
+  <main>
+    <h1>Ratespiel</h1>
+    <p>Welche Karte aus dem Set 151 ist gesucht? Rate richtig und gewinne einen Booster.</p>
+    <section class="stage">
+      <div class="display"><div class="mystery" id="mystery">?</div></div>
+      <div class="round">
+        <h2 id="question">Deine Hinweise</h2>
+        <ol id="clues"></ol>
+        <button id="hint" class="link">+ Nächster Hinweis</button>
+        <form id="answer">
+          <label for="name">Kartenname</label>
+          <input id="name" autocomplete="off" required placeholder="Dein Tipp …" maxlength="60">
+          <div class="actions">
+            <button class="button yellow">Tipp prüfen</button>
+            <button class="link" type="button" id="skip">Auflösen</button>
+          </div>
+        </form>
+        <p role="status" id="result"></p>
+        <div id="after" class="actions" hidden>
+          <a class="button yellow" href="opening.html" id="reward">Booster öffnen</a>
+          <button class="button white" id="again">Neue Runde</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer></footer>
+</body>
 </html>
