@@ -49,7 +49,13 @@ const storageKey = 'guess-n-gamba-v1';
 let state = { packs: 0, owned: {}, fresh: [], wishlist: [], holo: [] };
 try {
   const saved = localStorage.getItem(storageKey);
-  if (saved) state = JSON.parse(saved);
+  if (saved) {
+    state = JSON.parse(saved);
+  } else {
+    // Einmalig das Booster-Guthaben der ersten Version übernehmen.
+    const previousPacks = Number(localStorage.getItem('booster'));
+    if (Number.isSafeInteger(previousPacks) && previousPacks > 0) state.packs = previousPacks;
+  }
 } catch {
   document.querySelector('footer').prepend('Lokaler Speicher ist nicht verfügbar.');
 }
