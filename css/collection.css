@@ -4,6 +4,7 @@ body {
 
 .tabs {
   display: flex;
+
   button {
     border-color: var(--button-color);
     background-color: var(--button-color);
